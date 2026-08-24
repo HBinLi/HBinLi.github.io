@@ -23,13 +23,41 @@ My research interests mainly focus on achieving robustness against open-world ch
 
 
 # 🔥 News
-- *2026.05*: One papers was accepted by International Conference on Machine Learning (ICML 2026).
-- *2026.01*: One papers was accepted by International Conference on Learning Representations (ICLR 2026).
+- *2026.08*: One paper was accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI 2026).
+- *2026.05*: One paper was accepted by International Conference on Machine Learning (ICML 2026).
+- *2026.01*: One paper was accepted by International Conference on Learning Representations (ICLR 2026).
 
 # 📝 Publications 
 
 <sup>*</sup> Equal contribution <sup>†</sup> Corresponding author
 
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">arXiv</div>
+<img src='https://raw.githubusercontent.com/XLearning-SCU/Active-SWE/main/docs/active-swe-overview.png' alt="Active-SWE overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+
+[<em>**arXiv'26**</em>] [Active-SWE: Benchmarking Coding Agents for Proactive Bug Fixing without Issue Reports](https://arxiv.org/abs/2608.04682) \\
+**Haobin Li**, Ping Deng, Weizhong Qian, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
+
+<a href="https://github.com/XLearning-SCU/Active-SWE"><strong>Code</strong></a >
+\|
+<a href="https://huggingface.co/datasets/XLearning-SCU/Active-SWE"><strong>Hugging Face</strong></a >
+\|
+<a href="https://hbinli.github.io/Active-SWE/"><strong>Homepage / Leaderboard</strong></a >
+\|
+<a href="https://app.notion.com/p/3b4ca29afea580f2b818db15433a672a?source=copy_link"><strong>中文简介</strong></a >
+\|
+[![](https://img.shields.io/github/stars/XLearning-SCU/Active-SWE?style=social&label=Stars)](https://github.com/XLearning-SCU/Active-SWE)
+
+
+- Introduce the first benchmark for proactive bug fixing without issue reports, featuring 1,663 tasks across six bug categories and eight programming languages.
+- Provide a difficulty-aware task formulation pipeline and a dual-track evaluation framework for recorded and potential bugs.
+
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'><div>
@@ -43,6 +71,10 @@ My research interests mainly focus on achieving robustness against open-world ch
 
 <a href="https://github.com/XLearning-SCU/Reliable_TWI"><strong>Code</strong></a >
 \|
+<a href="https://mp.weixin.qq.com/s/v9Y-EUGT-PXkp96A3hV4Bg"><strong>PaperWeekly 报道</strong></a >
+\|
+<a href="https://mp.weixin.qq.com/s/6GdTKV11lJSfH25AQFz1mA"><strong>AI TIME 报道</strong></a >
+\|
 
 
 - First reveal and study noisy mining and reasoning in thinking with images.
@@ -53,12 +85,12 @@ My research interests mainly focus on achieving robustness against open-world ch
 
 <div class='paper-box'>
 <div class='paper-box-image'><div>
-<div class="badge">Arxiv</div>
+<div class="badge">IEEE TPAMI</div>
 <img src='images/rest.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
-[<em>**Arxiv'25**</em>] [Toward Robust and Harmonious Adaptation for Cross-modal Retrieval](https://arxiv.org/pdf/2511.14416) \\
+[<em>**TPAMI'26**</em>] [Toward Robust and Harmonious Adaptation for Cross-modal Retrieval](https://arxiv.org/pdf/2511.14416) \\
 **Haobin Li**, Mouxing Yang, Xi Peng
 
 \|
@@ -81,6 +113,8 @@ My research interests mainly focus on achieving robustness against open-world ch
 **Haobin Li**, Yijie Lin, Peng Hu, Mouxing Yang, Xi Peng
 
 <a href="https://github.com/XLearning-SCU/RULE"><strong>Code</strong></a >
+\|
+<a href="https://mp.weixin.qq.com/s/bGGYLuhKqJjX1qrCfuKLdw"><strong>机器之心报道</strong></a >
 \|
 
 
@@ -116,11 +150,12 @@ My research interests mainly focus on achieving robustness against open-world ch
 <div class='paper-box-text' markdown="1">
 
 
-[<em>**ICLR’25 Spotlight**</em>] [Test-time Adaptation for Cross-modal Retrieval with Query Shift](https://pengxi.me/wp-content/uploads/2025/11/Community-aware-Multi-view-Representation-Learning-with-Incomplete-Information.pdf) \\
+[<em>**ICLR’25 Spotlight**</em>] [Test-time Adaptation for Cross-modal Retrieval with Query Shift](https://openreview.net/pdf?id=BmG88rONaU) \\
 **Haobin Li**, Peng Hu, Qianjun Zhang, Xi Peng, Xiting Liu, Mouxing Yang
 
 <a href="https://github.com/XLearning-SCU/2025-ICLR-TCR"><strong>Code</strong></a >
-<a href="https://mp.weixin.qq.com/s/w3mp7j6_7ZIfcmNFAUJDRA"><strong>中文简介</strong></a >
+\|
+<a href="https://mp.weixin.qq.com/s/w3mp7j6_7ZIfcmNFAUJDRA"><strong>机器之心报道</strong></a >
 \|
 
 
