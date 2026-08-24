@@ -35,7 +35,7 @@ My research interests mainly focus on achieving robustness against open-world ch
 <div class='paper-box'>
 <div class='paper-box-image'><div>
 <div class="badge">arXiv</div>
-<img src='https://raw.githubusercontent.com/XLearning-SCU/Active-SWE/main/docs/active-swe-overview.png' alt="Active-SWE overview" width="100%"></div></div>
+<img src='images/active-swe.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
