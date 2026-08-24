@@ -53,7 +53,7 @@ My research interests mainly focus on achieving robustness against open-world ch
 [![](https://img.shields.io/github/stars/XLearning-SCU/Active-SWE?style=social&label=Stars)](https://github.com/XLearning-SCU/Active-SWE)
 
 
-- The first benchmark for evaluating coding agents for proactive bug fixing.
+- The first benchmark that evaluates coding agents in proactive bug fixing.
 - 1,663 high-quality tasks across six bug categories and eight languages.
 
 </div>
@@ -93,6 +93,7 @@ My research interests mainly focus on achieving robustness against open-world ch
 [<em>**TPAMI'26**</em>] [Toward Robust and Harmonious Adaptation for Cross-modal Retrieval](https://arxiv.org/pdf/2511.14416) \\
 **Haobin Li**, Mouxing Yang, Xi Peng
 
+<a href="https://github.com/XLearning-SCU/REST"><strong>Code</strong></a >
 \|
 
 
