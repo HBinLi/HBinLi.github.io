@@ -53,8 +53,8 @@ My research interests mainly focus on achieving robustness against open-world ch
 [![](https://img.shields.io/github/stars/XLearning-SCU/Active-SWE?style=social&label=Stars)](https://github.com/XLearning-SCU/Active-SWE)
 
 
-- Introduce the first benchmark for proactive bug fixing without issue reports, featuring 1,663 tasks across six bug categories and eight programming languages.
-- Provide a difficulty-aware task formulation pipeline and a dual-track evaluation framework for recorded and potential bugs.
+- The first benchmark for evaluating coding agents for proactive bug fixing.
+- 1,663 high-quality tasks across six bug categories and eight languages.
 
 </div>
 </div>
