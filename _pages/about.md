@@ -43,8 +43,6 @@ My research interests mainly focus on achieving robustness against open-world ch
 **Haobin Li**, Zhichao Huang, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
 
 <a href="https://github.com/XLearning-SCU/FoamRSI"><strong>Code</strong></a >
-\|
-<a href="https://arxiv.org/pdf/2612.23954"><strong>Paper</strong></a >
 
 
 - Distills OpenFOAM reference cases into general and domain-specific skills.
@@ -64,8 +62,6 @@ My research interests mainly focus on achieving robustness against open-world ch
 **Haobin Li**, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
 
 <a href="https://github.com/XLearning-SCU/HERO"><strong>Code</strong></a >
-\|
-<a href="https://arxiv.org/pdf/2609.38885"><strong>Paper</strong></a >
 \|
 <a href="https://huggingface.co/collections/XLearning-SCU/hero"><strong>Model</strong></a >
 \|
