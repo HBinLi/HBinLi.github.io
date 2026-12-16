@@ -35,6 +35,54 @@ My research interests mainly focus on achieving robustness against open-world ch
 <div class='paper-box'>
 <div class='paper-box-image'><div>
 <div class="badge">arXiv</div>
+<img src='images/foamrsi.png' alt="FoamRSI hierarchical skill induction and dual-level recursive evolution" width="100%" style="object-fit: contain; background: white;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+
+[<em>**arXiv'26**</em>] [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954) \\
+**Haobin Li**, Zhichao Huang, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
+
+<a href="https://github.com/XLearning-SCU/FoamRSI"><strong>Code</strong></a >
+\|
+<a href="https://arxiv.org/pdf/2612.23954"><strong>Paper</strong></a >
+
+
+- Distills OpenFOAM reference cases into general and domain-specific skills.
+- Jointly evolves skills and tools using feedback from CFD simulation runs.
+
+</div>
+</div>
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">arXiv</div>
+<img src='images/hero.png' alt="HERO efficiency credit assignment and hierarchical policy optimization" width="100%" style="object-fit: contain; background: white;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+
+[<em>**arXiv'26**</em>] [Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents](https://arxiv.org/abs/2609.38885) \\
+**Haobin Li**, Liang Jiang, Zhenyu Huang, Mouxing Yang, Xi Peng
+
+<a href="https://github.com/XLearning-SCU/HERO"><strong>Code</strong></a >
+\|
+<a href="https://arxiv.org/pdf/2609.38885"><strong>Paper</strong></a >
+\|
+<a href="https://huggingface.co/collections/XLearning-SCU/hero"><strong>Model</strong></a >
+\|
+<a href="https://huggingface.co/datasets/XLearning-SCU/HERO-Trajectories"><strong>Trajectories</strong></a >
+\|
+[![](https://img.shields.io/github/stars/XLearning-SCU/HERO?style=social&label=Stars)](https://github.com/XLearning-SCU/HERO)
+
+
+- Trains coding agents to use fewer tokens while prioritizing issue resolution.
+- Assigns credit for efficiency across entire trajectories and individual turns.
+
+</div>
+</div>
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">arXiv</div>
 <img src='images/active-swe.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
